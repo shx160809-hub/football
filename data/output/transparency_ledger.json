@@ -6828,5 +6828,76 @@
     ],
     "settled": false,
     "results": []
+  },
+  {
+    "date": "2026-12-10",
+    "created_at": "2026-12-11 00:42:28",
+    "prev_hash": "d6cabd7e7d1fa230d5cda40edde51af392fddc6b5e34b1377e943d9c7529cb6d",
+    "hash": "25a8e15a12581f0b44a7898eea5761d97a8f74373fc7e69678d9c2713206642d",
+    "n_picks": 5,
+    "picks": [
+      {
+        "match": "Bayern Munich vs Dortmund",
+        "league": "BL1",
+        "probs": [
+          0.641,
+          0.193,
+          0.166
+        ],
+        "edge": 0.0563,
+        "kelly": 0.0222,
+        "pick": "观望"
+      },
+      {
+        "match": "Barcelona vs Real Madrid",
+        "league": "PD",
+        "probs": [
+          0.4775,
+          0.2363,
+          0.2862
+        ],
+        "edge": 0.0425,
+        "kelly": 0.0105,
+        "pick": "观望"
+      },
+      {
+        "match": "Arsenal vs Liverpool",
+        "league": "PL",
+        "probs": [
+          0.5617,
+          0.2558,
+          0.1825
+        ],
+        "edge": 0.1638,
+        "kelly": 0.0622,
+        "pick": "观望"
+      },
+      {
+        "match": "Inter vs Milan",
+        "league": "SA",
+        "probs": [
+          0.5212,
+          0.2452,
+          0.2335
+        ],
+        "edge": 0.0675,
+        "kelly": 0.0215,
+        "pick": "观望"
+      },
+      {
+        "match": "Paris SG vs Marseille",
+        "league": "FL1",
+        "probs": [
+          0.5838,
+          0.2137,
+          0.2025
+        ],
+        "edge": 0.0318,
+        "kelly": 0.0063,
+        "pick": "观望"
+      }
+    ],
+    "settled": false,
+    "results": []
   }
 ]
